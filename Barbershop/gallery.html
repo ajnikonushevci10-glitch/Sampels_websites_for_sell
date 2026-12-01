@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lookbook &amp; Archive | NOIR &amp; BLADE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="brand">NOIR &amp; BLADE</a>
+    <button class="menu-toggle" id="menuToggle">MENU</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">01. Atelier</a></li>
+      <li><a href="services.html">02. Services</a></li>
+      <li><a href="barbers.html">03. Masters</a></li>
+      <li><a href="gallery.html" class="active">04. Lookbook</a></li>
+      <li><a href="contact.html">05. Reserve</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Book Chair</a>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="eyebrow">04 / Visual Archive</span>
+      <h1 class="display-title">Atelier Lookbook</h1>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar" id="galleryFilters">
+        <button class="filter-btn active" data-filter="all">All Plates (09)</button>
+        <button class="filter-btn" data-filter="cuts">Cuts &amp; Texture</button>
+        <button class="filter-btn" data-filter="craft">Craft &amp; Tools</button>
+        <button class="filter-btn" data-filter="space">The Space</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item" data-category="cuts" data-title="Textured Crop — Plate 01">
+          <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=80" alt="Textured Crop">
+          <div class="gallery-overlay"><span class="eyebrow">Cuts</span><h4>Textured Scissor Crop</h4></div>
+        </div>
+
+        <div class="gallery-item" data-category="craft" data-title="Straight Razor Ritual — Plate 02">
+          <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80" alt="Straight Razor">
+          <div class="gallery-overlay"><span class="eyebrow">Craft</span><h4>Straight Razor Ritual</h4></div>
+        </div>
+
+        <div class="gallery-item" data-category="space" data-title="Chair No. 01 — Plate 03">
+          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=80" alt="Barber Chair">
+          <div class="gallery-overlay"><span class="eyebrow">Space</span><h4>Chair No. 01</h4></div>
+        </div>
+
+        <div class="gallery-item" data-category="craft" data-title="Japanese Steel Shears — Plate 04">
+          <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80" alt="Scissor Work">
+          <div class="gallery-overlay"><span class="eyebrow">Craft</span><h4>Japanese Steel Shears</h4></div>
+        </div>
+
+        <div class="gallery-item" data-category="cuts" data-title="Architectural Fade — Plate 05">
+          <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=800&q=80" alt="Architectural Fade">
+          <div class="gallery-overlay"><span class="eyebrow">Cuts</span><h4>Architectural Fade</h4></div>
+        </div>
+
+        <div class="gallery-item" data-category="craft" data-title="Tools of Precision — Plate 06">
+          <img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=800&q=80" alt="Barber Tools">
+          <div class="gallery-overlay"><span class="eyebrow">Craft</span><h4>Tools of Precision</h4></div>
+        </div>
+
+        <div class="gallery-item" data-category="cuts" data-title="Beard Geometry — Plate 07">
+          <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=800&q=80" alt="Beard Sculpting">
+          <div class="gallery-overlay"><span class="eyebrow">Cuts</span><h4>Beard Geometry</h4></div>
+        </div>
+
+        <div class="gallery-item" data-category="space" data-title="Soho Interior — Plate 08">
+          <img src="https://images.unsplash.com/photo-1532710093739-9470acff878f?auto=format&fit=crop&w=800&q=80" alt="Barbershop Interior">
+          <div class="gallery-overlay"><span class="eyebrow">Space</span><h4>Soho Interior</h4></div>
+        </div>
+
+        <div class="gallery-item" data-category="craft" data-title="Hot Towel Compress — Plate 09">
+          <img src="https://images.unsplash.com/photo-1593702275687-f8b402bf1fb5?auto=format&fit=crop&w=800&q=80" alt="Grooming Detail">
+          <div class="gallery-overlay"><span class="eyebrow">Craft</span><h4>Hot Towel Compress</h4></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="Preview">
+      <div class="lightbox-footer">
+        <span id="lightboxCaption" style="font-family: var(--font-mono); font-size: 0.8rem;"></span>
+        <button id="closeLightbox" class="btn btn-outline" style="padding: 0.4rem 1rem;">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="brand" style="font-size: 1.2rem;">NOIR &amp; BLADE</div>
+    <div>418 Mercer St, Suite 2B — Tue–Sun 10:00 AM – 8:00 PM</div>
+    <div>&copy; 2026 Noir &amp; Blade Grooming Atelier</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

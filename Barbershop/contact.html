@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reserve Appointment | NOIR &amp; BLADE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="brand">NOIR &amp; BLADE</a>
+    <button class="menu-toggle" id="menuToggle">MENU</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">01. Atelier</a></li>
+      <li><a href="services.html">02. Services</a></li>
+      <li><a href="barbers.html">03. Masters</a></li>
+      <li><a href="gallery.html">04. Lookbook</a></li>
+      <li><a href="contact.html" class="active">05. Reserve</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Book Chair</a>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="eyebrow">05 / Concierge</span>
+      <h1 class="display-title">Reserve Your Chair</h1>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container booking-grid">
+      <form id="bookingForm">
+        <div class="form-group">
+          <label for="clientName">Full Name</label>
+          <input type="text" id="clientName" required placeholder="e.g. Alexander Mercer" />
+        </div>
+
+        <div class="form-group">
+          <label for="clientPhone">Phone Number</label>
+          <input type="tel" id="clientPhone" required placeholder="+1 (555) 234-5678" />
+        </div>
+
+        <div class="form-group">
+          <label for="serviceSelect">Select Ritual</label>
+          <select id="serviceSelect">
+            <option value="The Architectural Cut">The Architectural Cut — $65 (60m)</option>
+            <option value="Skin Fade & Taper">Skin Fade &amp; Taper — $60 (50m)</option>
+            <option value="Obsidian Hot-Towel Shave">Obsidian Hot-Towel Shave — $55 (45m)</option>
+            <option value="Beard Sculpt & Steam">Beard Sculpt &amp; Steam — $40 (35m)</option>
+            <option value="Activated Charcoal Facial">Activated Charcoal Facial — $50 (40m)</option>
+            <option value="The Complete Atelier Ritual">The Complete Atelier Ritual — $110 (90m)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="barberSelect">Master Barber</label>
+          <select id="barberSelect">
+            <option value="Julian Vance">Julian Vance (Founder / Scissor)</option>
+            <option value="Marcus Thorne">Marcus Thorne (Senior / Fades)</option>
+            <option value="Soren Lindqvist">Soren Lindqvist (Master Shaver)</option>
+          </select>
+        </div>
+
+        <div class="grid-2" style="gap: 1rem;">
+          <div class="form-group">
+            <label for="bookingDate">Preferred Date</label>
+            <input type="date" id="bookingDate" required />
+          </div>
+          <div class="form-group">
+            <label for="bookingTime">Time Slot</label>
+            <select id="bookingTime">
+              <option value="10:30 AM">10:30 AM</option>
+              <option value="12:00 PM">12:00 PM</option>
+              <option value="02:00 PM">02:00 PM</option>
+              <option value="04:30 PM">04:30 PM</option>
+              <option value="06:30 PM">06:30 PM</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="btn" style="width: 100%;">Confirm Reservation</button>
+      </form>
+
+      <div>
+        <div class="receipt-box">
+          <span class="eyebrow">Atelier Location</span>
+          <h3 style="margin-bottom: 1rem;">418 Mercer St, Suite 2B</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+            Tuesday – Friday: 10:00 AM – 8:00 PM<br>
+            Saturday – Sunday: 10:00 AM – 6:00 PM<br>
+            Monday: Closed
+          </p>
+          <hr style="border: 0; border-top: 1px solid var(--border-hairline); margin: 1.5rem 0;">
+          <span class="eyebrow">Your Active Reservations</span>
+          <div id="savedBookingsList">
+            <p style="color: var(--text-muted); font-size: 0.9rem;">No appointments booked yet.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="brand" style="font-size: 1.2rem;">NOIR &amp; BLADE</div>
+    <div>418 Mercer St, Suite 2B — Tue–Sun 10:00 AM – 8:00 PM</div>
+    <div>&copy; 2026 Noir &amp; Blade Grooming Atelier</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

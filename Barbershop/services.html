@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services &amp; Rituals | NOIR &amp; BLADE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="brand">NOIR &amp; BLADE</a>
+    <button class="menu-toggle" id="menuToggle">MENU</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">01. Atelier</a></li>
+      <li><a href="services.html" class="active">02. Services</a></li>
+      <li><a href="barbers.html">03. Masters</a></li>
+      <li><a href="gallery.html">04. Lookbook</a></li>
+      <li><a href="contact.html">05. Reserve</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Book Chair</a>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="eyebrow">02 / Grooming Ledger</span>
+      <h1 class="display-title">Services &amp; Rituals</h1>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar" id="serviceFilters">
+        <button class="filter-btn active" data-filter="all">All Rituals</button>
+        <button class="filter-btn" data-filter="hair">Hair Architecture</button>
+        <button class="filter-btn" data-filter="shave">Razor &amp; Beard</button>
+        <button class="filter-btn" data-filter="facial">Skin &amp; Scalp</button>
+      </div>
+
+      <div id="serviceList">
+        <div class="service-item" data-category="hair">
+          <div>
+            <h3>The Architectural Cut</h3>
+            <p class="service-meta">60 MIN // CONSULTATION, PRECISION SCISSOR &amp; FADE, SHAMPOO, STYLING</p>
+            <p style="color: var(--text-secondary); margin-top: 0.6rem;">Tailored to head shape and natural growth patterns for effortless grow-out.</p>
+          </div>
+          <div class="service-price-box">
+            <span class="price">$65</span>
+            <a href="contact.html?service=The%20Architectural%20Cut" class="btn btn-outline" style="padding: 0.5rem 1rem;">Select</a>
+          </div>
+        </div>
+
+        <div class="service-item" data-category="hair">
+          <div>
+            <h3>Skin Fade &amp; Taper</h3>
+            <p class="service-meta">50 MIN // ZERO-GAP FOIL GRADIENT, SCISSOR CROP, NECK RAZOR</p>
+            <p style="color: var(--text-secondary); margin-top: 0.6rem;">Seamless transition down to the skin with crisp perimeter detailing.</p>
+          </div>
+          <div class="service-price-box">
+            <span class="price">$60</span>
+            <a href="contact.html?service=Skin%20Fade%20%26%20Taper" class="btn btn-outline" style="padding: 0.5rem 1rem;">Select</a>
+          </div>
+        </div>
+
+        <div class="service-item" data-category="shave">
+          <div>
+            <h3>Obsidian Hot-Towel Shave</h3>
+            <p class="service-meta">45 MIN // 3 STEAM COMPRESSES, PRE-SHAVE OIL, STRAIGHT RAZOR</p>
+            <p style="color: var(--text-secondary); margin-top: 0.6rem;">Traditional two-pass wet shave finished with alum block and cold stone balm.</p>
+          </div>
+          <div class="service-price-box">
+            <span class="price">$55</span>
+            <a href="contact.html?service=Obsidian%20Hot-Towel%20Shave" class="btn btn-outline" style="padding: 0.5rem 1rem;">Select</a>
+          </div>
+        </div>
+
+        <div class="service-item" data-category="shave">
+          <div>
+            <h3>Beard Sculpt &amp; Steam</h3>
+            <p class="service-meta">35 MIN // FREEHAND SHAPING, RAZOR LINE-UP, CEDARWOOD OIL</p>
+            <p style="color: var(--text-secondary); margin-top: 0.6rem;">Structured jawline geometry balanced to facial proportions.</p>
+          </div>
+          <div class="service-price-box">
+            <span class="price">$40</span>
+            <a href="contact.html?service=Beard%20Sculpt%20%26%20Steam" class="btn btn-outline" style="padding: 0.5rem 1rem;">Select</a>
+          </div>
+        </div>
+
+        <div class="service-item" data-category="facial">
+          <div>
+            <h3>Activated Charcoal Facial</h3>
+            <p class="service-meta">40 MIN // EXFOLIATION, DETOX MASK, LYMPHATIC MASSAGE</p>
+            <p style="color: var(--text-secondary); margin-top: 0.6rem;">Deep pore purification designed specifically for thicker skin and razor irritation.</p>
+          </div>
+          <div class="service-price-box">
+            <span class="price">$50</span>
+            <a href="contact.html?service=Activated%20Charcoal%20Facial" class="btn btn-outline" style="padding: 0.5rem 1rem;">Select</a>
+          </div>
+        </div>
+
+        <div class="service-item" data-category="hair shave facial">
+          <div>
+            <h3>The Complete Atelier Ritual</h3>
+            <p class="service-meta">90 MIN // ARCHITECTURAL CUT + SHAVE/BEARD + CHARCOAL TREATMENT</p>
+            <p style="color: var(--text-secondary); margin-top: 0.6rem;">Our flagship top-to-bottom restoration experience.</p>
+          </div>
+          <div class="service-price-box">
+            <span class="price">$110</span>
+            <a href="contact.html?service=The%20Complete%20Atelier%20Ritual" class="btn btn-outline" style="padding: 0.5rem 1rem;">Select</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="brand" style="font-size: 1.2rem;">NOIR &amp; BLADE</div>
+    <div>418 Mercer St, Suite 2B — Tue–Sun 10:00 AM – 8:00 PM</div>
+    <div>&copy; 2026 Noir &amp; Blade Grooming Atelier</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
